@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 620" width="1260" height="620">
+<rect width="1260" height="620" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="16" y="16" width="1228" height="64" rx="14" fill="#0f172a"/>
+<text x="40" y="45" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Estrategia de respaldo Regla 3-2-1 y niveles de recuperación del sistema</text>
+<text x="40" y="66" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" fill="#93c5fd">Protección frente a fallos de hardware, errores humanos, actualizaciones fallidas y ataques de ransomware</text>
+<rect x="24" y="98" width="384" height="186" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="78" cy="158" r="34" fill="#2563eb"/>
+<text x="78" y="171" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="36" font-weight="900" fill="#ffffff" text-anchor="middle">3</text>
+<text x="128" y="152" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="17" font-weight="800" fill="#2563eb">COPIAS DE LOS DATOS</text>
+<text x="128" y="174" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">Pilar obligatorio Regla 3-2-1</text>
+<text x="48" y="226" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">1 copia primaria en producción más al</text>
+<text x="48" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">menos 2 copias independientes de respaldo.</text>
+<rect x="438" y="98" width="384" height="186" rx="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<circle cx="492" cy="158" r="34" fill="#059669"/>
+<text x="492" y="171" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="36" font-weight="900" fill="#ffffff" text-anchor="middle">2</text>
+<text x="542" y="152" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="17" font-weight="800" fill="#059669">SOPORTES DISTINTOS</text>
+<text x="542" y="174" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">Pilar obligatorio Regla 3-2-1</text>
+<text x="462" y="226" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Combinar dos medios distintos: SSD/NVMe interno más</text>
+<text x="462" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">servidor NAS o disco USB externo.</text>
+<rect x="852" y="98" width="384" height="186" rx="16" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<circle cx="906" cy="158" r="34" fill="#d97706"/>
+<text x="906" y="171" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="36" font-weight="900" fill="#ffffff" text-anchor="middle">1</text>
+<text x="956" y="152" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="17" font-weight="800" fill="#d97706">COPIA EXTERNA / OFFLINE</text>
+<text x="956" y="174" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">Pilar obligatorio Regla 3-2-1</text>
+<text x="876" y="226" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">Almacenada en otra sede física o nube inmutable</text>
+<text x="876" y="250" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b">(aislada frente a incendios, robos o cifrado).</text>
+<rect x="24" y="304" width="1212" height="294" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="48" y="338" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">Diferencia técnica entre copia de archivos, instantánea e imagen completa</text>
+<rect x="44" y="358" width="374" height="220" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+<rect x="58" y="372" width="346" height="34" rx="8" fill="#0284c7"/>
+<text x="70" y="394" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#ffffff">Nivel 1 · Copia de archivos</text>
+<text x="62" y="430" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">Protege: carpetas y datos del usuario</text>
+<text x="62" y="453" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0284c7">Herramientas: rsync, restic, Borg, Historial de archivos</text>
+<line x1="62" y1="468" x2="400" y2="468" stroke="#94a3b8" stroke-width="1"/>
+<text x="62" y="494" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">No restaura un SO que no arranca, pero permite</text>
+<text x="62" y="515" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">recuperar documentos concretos con rapidez y</text>
+<text x="62" y="536" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">mínimo espacio.</text>
+<rect x="443" y="358" width="374" height="220" rx="14" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="457" y="372" width="346" height="34" rx="8" fill="#7c3aed"/>
+<text x="469" y="394" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#ffffff">Nivel 2 · Instantánea (Snapshot)</text>
+<text x="461" y="430" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">Protege: estado del SO, registro y drivers</text>
+<text x="461" y="453" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7c3aed">Herramientas: Timeshift, Puntos Windows y Snapshots</text>
+<line x1="461" y1="468" x2="799" y2="468" stroke="#94a3b8" stroke-width="1"/>
+<text x="461" y="494" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">Revierte en segundos una actualización o</text>
+<text x="461" y="515" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">cambio de configuración defectuoso sin alterar</text>
+<text x="461" y="536" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">los documentos personales.</text>
+<rect x="842" y="358" width="374" height="220" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+<rect x="856" y="372" width="346" height="34" rx="8" fill="#16a34a"/>
+<text x="868" y="394" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#ffffff">Nivel 3 · Imagen de disco (Bare-metal)</text>
+<text x="860" y="430" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">Protege: disco íntegro (GPT/MBR + SO + datos)</text>
+<text x="860" y="453" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#16a34a">Herramientas: Clonezilla, Veeam Agent, Rescuezilla</text>
+<line x1="860" y1="468" x2="1198" y2="468" stroke="#94a3b8" stroke-width="1"/>
+<text x="860" y="494" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">Clonación bloque a bloque para restaurar</text>
+<text x="860" y="515" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">equipos desde cero ante rotura física del</text>
+<text x="860" y="536" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" fill="#1e293b">SSD/HDD o despliegue masivo de aulas.</text>
+</svg>

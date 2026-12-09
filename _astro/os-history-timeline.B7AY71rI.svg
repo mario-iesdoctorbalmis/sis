@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 650" width="1320" height="650">
+<defs>
+  <linearGradient id="bgTl" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0f172a"/>
+    <stop offset="100%" stop-color="#1e293b"/>
+  </linearGradient>
+</defs>
+<rect width="1320" height="650" rx="20" fill="url(#bgTl)"/>
+<text x="48" y="54" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="25" font-weight="800" fill="#f8fafc">Evolución histórica de los sistemas operativos</text>
+<text x="48" y="80" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="14" fill="#94a3b8">De las tarjetas perforadas y los grandes mainframes a la virtualización, los dispositivos móviles y la computación en la nube</text>
+<path d="M 80 252 L 1225 252 C 1272 252, 1272 290, 1225 290 L 95 290 C 42 290, 42 502, 95 502 L 1230 502" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+<polygon points="1245,502 1225,492 1225,512" fill="#f97316"/>
+<rect x="65" y="100" width="270" height="134" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+<rect x="79" y="112" width="104" height="26" rx="13" fill="#38bdf8"/>
+<text x="131" y="130" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">1945–1955</text>
+<text x="81" y="160" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">Sin SO y lotes (Batch)</text>
+<text x="81" y="183" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Tarjetas perforadas y válvulas;</text>
+<text x="81" y="201" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">ejecución secuencial de un</text>
+<text x="81" y="219" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">único programa por turno.</text>
+<line x1="200.0" y1="234" x2="200.0" y2="252" stroke="#38bdf8" stroke-width="3"/>
+<circle cx="200.0" cy="252" r="10" fill="#38bdf8" stroke="#0f172a" stroke-width="3"/>
+<rect x="370" y="100" width="270" height="134" rx="14" fill="#1e293b" stroke="#60a5fa" stroke-width="2"/>
+<rect x="384" y="112" width="104" height="26" rx="13" fill="#60a5fa"/>
+<text x="436" y="130" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">1960s</text>
+<text x="386" y="160" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">Multiprogramación</text>
+<text x="386" y="183" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Tiempo compartido (CTSS,</text>
+<text x="386" y="201" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">MULTICS) y mainframes IBM</text>
+<text x="386" y="219" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">S/360 con varios usuarios.</text>
+<line x1="505.0" y1="234" x2="505.0" y2="252" stroke="#60a5fa" stroke-width="3"/>
+<circle cx="505.0" cy="252" r="10" fill="#60a5fa" stroke="#0f172a" stroke-width="3"/>
+<rect x="675" y="100" width="270" height="134" rx="14" fill="#1e293b" stroke="#818cf8" stroke-width="2"/>
+<rect x="689" y="112" width="104" height="26" rx="13" fill="#818cf8"/>
+<text x="741" y="130" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">1969–1973</text>
+<text x="691" y="160" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">Nacimiento de UNIX</text>
+<text x="691" y="183" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Thompson y Ritchie crean</text>
+<text x="691" y="201" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">UNIX en Bell Labs y lo</text>
+<text x="691" y="219" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">reescriben en lenguaje C.</text>
+<line x1="810.0" y1="234" x2="810.0" y2="252" stroke="#818cf8" stroke-width="3"/>
+<circle cx="810.0" cy="252" r="10" fill="#818cf8" stroke="#0f172a" stroke-width="3"/>
+<rect x="980" y="100" width="270" height="134" rx="14" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+<rect x="994" y="112" width="104" height="26" rx="13" fill="#a78bfa"/>
+<text x="1046" y="130" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">1981–1983</text>
+<text x="996" y="160" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">MS-DOS y Proyecto GNU</text>
+<text x="996" y="183" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">MS-DOS estandariza la CLI en</text>
+<text x="996" y="201" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">el IBM PC (1981); Stallman</text>
+<text x="996" y="219" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">inicia GNU libre (1983).</text>
+<line x1="1115.0" y1="234" x2="1115.0" y2="252" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="1115.0" cy="252" r="10" fill="#a78bfa" stroke="#0f172a" stroke-width="3"/>
+<rect x="65" y="346" width="270" height="134" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+<rect x="79" y="358" width="104" height="26" rx="13" fill="#34d399"/>
+<text x="131" y="376" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">1984–1985</text>
+<text x="81" y="406" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">Revolución gráfica (GUI)</text>
+<text x="81" y="429" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Apple Mac OS (1984) y</text>
+<text x="81" y="447" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Windows 1.0 (1985) acercan</text>
+<text x="81" y="465" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">ventanas e iconos al usuario.</text>
+<line x1="200.0" y1="480" x2="200.0" y2="502" stroke="#34d399" stroke-width="3"/>
+<circle cx="200.0" cy="502" r="10" fill="#34d399" stroke="#0f172a" stroke-width="3"/>
+<rect x="370" y="346" width="270" height="134" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+<rect x="384" y="358" width="104" height="26" rx="13" fill="#10b981"/>
+<text x="436" y="376" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">1991–1993</text>
+<text x="386" y="406" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">Kernel Linux y BSD</text>
+<text x="386" y="429" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Linus Torvalds publica Linux</text>
+<text x="386" y="447" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">(GPL, 1992); nacen Debian,</text>
+<text x="386" y="465" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Slackware y FreeBSD (1993).</text>
+<line x1="505.0" y1="480" x2="505.0" y2="502" stroke="#10b981" stroke-width="3"/>
+<circle cx="505.0" cy="502" r="10" fill="#10b981" stroke="#0f172a" stroke-width="3"/>
+<rect x="675" y="346" width="270" height="134" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+<rect x="689" y="358" width="104" height="26" rx="13" fill="#f59e0b"/>
+<text x="741" y="376" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">2001–2008</text>
+<text x="691" y="406" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">Era NT, OS X y Móvil</text>
+<text x="691" y="429" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Windows XP (NT) y Mac OS X</text>
+<text x="691" y="447" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">(UNIX); irrumpen iOS (2007)</text>
+<text x="691" y="465" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">y Android sobre Linux (2008).</text>
+<line x1="810.0" y1="480" x2="810.0" y2="502" stroke="#f59e0b" stroke-width="3"/>
+<circle cx="810.0" cy="502" r="10" fill="#f59e0b" stroke="#0f172a" stroke-width="3"/>
+<rect x="980" y="346" width="270" height="134" rx="14" fill="#1e293b" stroke="#f97316" stroke-width="2"/>
+<rect x="994" y="358" width="104" height="26" rx="13" fill="#f97316"/>
+<text x="1046" y="376" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">2015–Hoy</text>
+<text x="996" y="406" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#f8fafc">Cloud, VMs y Contenedores</text>
+<text x="996" y="429" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Windows 11 / Server 2025,</text>
+<text x="996" y="447" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">hipervisores KVM/Proxmox,</text>
+<text x="996" y="465" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#cbd5e1" text-anchor="start">Docker, Kubernetes y nube.</text>
+<line x1="1115.0" y1="480" x2="1115.0" y2="502" stroke="#f97316" stroke-width="3"/>
+<circle cx="1115.0" cy="502" r="10" fill="#f97316" stroke="#0f172a" stroke-width="3"/>
+<rect x="65" y="544" width="1185" height="72" rx="12" fill="#0b1120" stroke="#334155" stroke-width="1.5"/>
+<text x="90" y="573" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#38bdf8">Tendencia histórica clave:</text>
+<text x="262" y="573" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" fill="#e2e8f0">evolución desde el acceso directo al hardware físico hacia capas de abstracción, aislamiento multiusuario y virtualización.</text>
+<text x="90" y="598" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" fill="#94a3b8">Dos grandes familias dominan hoy la industria: Windows NT (escritorio/empresa) y derivados UNIX/POSIX (GNU/Linux, BSD, macOS, Android, iOS).</text>
+</svg>

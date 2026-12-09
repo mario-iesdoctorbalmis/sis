@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 650" width="1280" height="650">
+<rect width="1280" height="650" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="16" y="16" width="1248" height="64" rx="14" fill="#0f172a"/>
+<text x="40" y="45" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Topologías de red virtual en hipervisores (VirtualBox / Proxmox / VMware)</text>
+<text x="40" y="66" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" fill="#93c5fd">Alcance de conectividad entre máquina virtual invitada (Guest), equipo anfitrión (Host), red local física (LAN) e Internet</text>
+<rect x="24" y="98" width="598" height="254" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="38" y="112" width="570" height="38" rx="10" fill="#2563eb"/>
+<text x="52" y="137" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">1. NAT (Por defecto)</text>
+<line x1="202" y1="206.0" x2="244" y2="206.0" stroke="#2563eb" stroke-width="3.5"/>
+<line x1="402" y1="206.0" x2="444" y2="206.0" stroke="#2563eb" stroke-width="3.5"/>
+<rect x="44" y="170" width="158" height="72" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="123.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#1d4ed8" text-anchor="middle">VM Invitada</text>
+<text x="123.0" y="222" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">10.0.2.15</text>
+<rect x="244" y="170" width="158" height="72" rx="10" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+<text x="323.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#3b82f6" text-anchor="middle">Motor NAT Host</text>
+<text x="323.0" y="222" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">Traducción IP</text>
+<rect x="444" y="170" width="158" height="72" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="523.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">Router / Internet</text>
+<text x="523.0" y="222" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">Salida exterior</text>
+<rect x="40" y="260" width="566" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="52" y="288" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#065f46">✓ La VM navega y descarga paquetes de Internet de inmediato.</text>
+<text x="52" y="316" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#991b1b">✗ Invisible desde la LAN (requiere reenvío de puertos para SSH/Web).</text>
+<rect x="658" y="98" width="598" height="254" rx="16" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+<rect x="672" y="112" width="570" height="38" rx="10" fill="#059669"/>
+<text x="686" y="137" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">2. Adaptador Puente (Bridged)</text>
+<line x1="836" y1="206.0" x2="878" y2="206.0" stroke="#059669" stroke-width="3.5"/>
+<line x1="1036" y1="206.0" x2="1078" y2="206.0" stroke="#059669" stroke-width="3.5"/>
+<rect x="678" y="170" width="158" height="72" rx="10" fill="#ffffff" stroke="#047857" stroke-width="2"/>
+<text x="757.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#047857" text-anchor="middle">VM Invitada</text>
+<text x="757.0" y="222" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">192.168.1.55</text>
+<rect x="878" y="170" width="158" height="72" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+<text x="957.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#10b981" text-anchor="middle">Switch / LAN Física</text>
+<text x="957.0" y="222" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">Mismo segmento</text>
+<rect x="1078" y="170" width="158" height="72" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="1157.0" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">Router / Internet</text>
+<text x="1157.0" y="222" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">DHCP real</text>
+<rect x="674" y="260" width="566" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="686" y="288" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#065f46">✓ La VM es un equipo más de la LAN: accesible desde otros PCs.</text>
+<text x="686" y="316" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#991b1b">⚠ Expone los servicios de la VM a toda la red física del aula/empresa.</text>
+<rect x="24" y="376" width="598" height="254" rx="16" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="38" y="390" width="570" height="38" rx="10" fill="#7c3aed"/>
+<text x="52" y="415" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">3. Red Interna (Internal Network)</text>
+<line x1="202" y1="484.0" x2="244" y2="484.0" stroke="#7c3aed" stroke-width="3.5"/>
+<line x1="402" y1="484.0" x2="444" y2="484.0" stroke="#7c3aed" stroke-width="3.5"/>
+<rect x="44" y="448" width="158" height="72" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="123.0" y="478" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#6d28d9" text-anchor="middle">VM 1 (Servidor)</text>
+<text x="123.0" y="500" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">172.16.0.1</text>
+<rect x="244" y="448" width="158" height="72" rx="10" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>
+<text x="323.0" y="478" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#8b5cf6" text-anchor="middle">Switch Virtual</text>
+<text x="323.0" y="500" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">intnet aislada</text>
+<rect x="444" y="448" width="158" height="72" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<text x="523.0" y="478" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#6d28d9" text-anchor="middle">VM 2 (Cliente)</text>
+<text x="523.0" y="500" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">172.16.0.2</text>
+<rect x="40" y="538" width="566" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="52" y="566" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#065f46">✓ Aislamiento total entre VMs: ideal para probar DHCP, AD o ataques.</text>
+<text x="52" y="594" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#991b1b">✗ Sin salida a Internet ni comunicación directa con el anfitrión.</text>
+<rect x="658" y="376" width="598" height="254" rx="16" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<rect x="672" y="390" width="570" height="38" rx="10" fill="#d97706"/>
+<text x="686" y="415" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">4. Solo Anfitrión (Host-Only)</text>
+<line x1="836" y1="484.0" x2="878" y2="484.0" stroke="#d97706" stroke-width="3.5"/>
+<line x1="1036" y1="484.0" x2="1078" y2="484.0" stroke="#d97706" stroke-width="3.5"/>
+<rect x="678" y="448" width="158" height="72" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<text x="757.0" y="478" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#b45309" text-anchor="middle">VM Invitada</text>
+<text x="757.0" y="500" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">192.168.56.101</text>
+<rect x="878" y="448" width="158" height="72" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+<text x="957.0" y="478" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#f59e0b" text-anchor="middle">vNIC vboxnet0</text>
+<text x="957.0" y="500" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">Red privada</text>
+<rect x="1078" y="448" width="158" height="72" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="1157.0" y="478" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">Equipo Anfitrión</text>
+<text x="1157.0" y="500" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">192.168.56.1</text>
+<rect x="674" y="538" width="566" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="686" y="566" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#065f46">✓ Conecta el Host (SSH, IDE, navegador) con las VMs sin salir a la LAN.</text>
+<text x="686" y="594" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#991b1b">✗ Sin salida a Internet salvo que se añada una 2.ª tarjeta en modo NAT.</text>
+</svg>

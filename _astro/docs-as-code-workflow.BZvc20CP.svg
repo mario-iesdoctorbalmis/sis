@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 420" width="1260" height="420">
+<rect width="1260" height="420" rx="20" fill="#0f172a"/>
+<text x="44" y="52" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="23" font-weight="800" fill="#ffffff">Flujo de documentación técnica como código (Docs-as-Code)</text>
+<text x="44" y="78" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" fill="#94a3b8">Trazabilidad reproducible desde la captura del inventario en terminal hasta la publicación web y archivo en PDF</text>
+<rect x="40" y="114" width="266" height="238" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2.2"/>
+<rect x="56" y="130" width="234" height="38" rx="10" fill="#38bdf8"/>
+<text x="173.0" y="155" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a" text-anchor="middle">1. Captura e Inventario</text>
+<text x="60" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Recolección automática CLI:</text>
+<text x="60" y="232" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• hostnamectl / lsblk / ip a</text>
+<text x="60" y="264" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Get-ComputerInfo / Get-Volume</text>
+<text x="60" y="296" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Evidencias sin contraseñas</text>
+<line x1="313" y1="233.0" x2="331" y2="233.0" stroke="#64748b" stroke-width="4"/>
+<polygon points="339,233.0 327,225.0 327,241.0" fill="#94a3b8"/>
+<rect x="344" y="114" width="266" height="238" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="2.2"/>
+<rect x="360" y="130" width="234" height="38" rx="10" fill="#34d399"/>
+<text x="477.0" y="155" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a" text-anchor="middle">2. Redacción Markdown</text>
+<text x="364" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Ficheros de texto plano (.md):</text>
+<text x="364" y="232" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Plantilla estándar de 5 bloques</text>
+<text x="364" y="264" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Comandos reproducibles</text>
+<text x="364" y="296" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Diagramas como código (D2)</text>
+<line x1="617" y1="233.0" x2="635" y2="233.0" stroke="#64748b" stroke-width="4"/>
+<polygon points="643,233.0 631,225.0 631,241.0" fill="#94a3b8"/>
+<rect x="648" y="114" width="266" height="238" rx="16" fill="#1e293b" stroke="#a78bfa" stroke-width="2.2"/>
+<rect x="664" y="130" width="234" height="38" rx="10" fill="#a78bfa"/>
+<text x="781.0" y="155" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a" text-anchor="middle">3. Control con Git</text>
+<text x="668" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Repositorio auditable:</text>
+<text x="668" y="232" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Historial quién / qué / cuándo</text>
+<text x="668" y="264" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Ramas por cambio o incidencia</text>
+<text x="668" y="296" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Secretos fuera del repositorio</text>
+<line x1="921" y1="233.0" x2="939" y2="233.0" stroke="#64748b" stroke-width="4"/>
+<polygon points="947,233.0 935,225.0 935,241.0" fill="#94a3b8"/>
+<rect x="952" y="114" width="266" height="238" rx="16" fill="#1e293b" stroke="#fbbf24" stroke-width="2.2"/>
+<rect x="968" y="130" width="234" height="38" rx="10" fill="#fbbf24"/>
+<text x="1085.0" y="155" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a" text-anchor="middle">4. Publicación Técnica</text>
+<text x="972" y="200" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Entrega multiplataforma:</text>
+<text x="972" y="232" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Portales Astro Starlight / Docsify</text>
+<text x="972" y="264" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Despliegue en GitHub Pages</text>
+<text x="972" y="296" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="400" fill="#cbd5e1">• Exportación PDF para auditoría</text>
+<rect x="40" y="368" width="1180" height="34" rx="8" fill="#1e293b"/>
+<text x="630" y="390" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0" text-anchor="middle">Regla de seguridad: nunca almacenar claves privadas ni contraseñas en texto plano; referenciar siempre el gestor corporativo (Vault / KeePassXC).</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 670" width="1240" height="670">
+<rect width="1240" height="670" rx="20" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="16" y="16" width="1208" height="64" rx="14" fill="#0f172a"/>
+<text x="40" y="45" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Estructura física en disco: esquema MBR frente a esquema GPT</text>
+<text x="40" y="66" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" fill="#93c5fd">Disposición de sectores de arranque, tablas de particiones, límites de direccionamiento y mecanismos de tolerancia a fallos</text>
+<rect x="24" y="96" width="580" height="552" rx="16" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<rect x="40" y="112" width="548" height="58" rx="12" fill="#ea580c"/>
+<text x="58" y="138" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">MBR (Master Boot Record)</text>
+<text x="58" y="158" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffedd5">BIOS Legacy / CSM  ·  Límite 2 TiB (32 bits)  ·  Máx. 4 primarias</text>
+<rect x="44" y="184" width="540" height="64" rx="8" fill="#fed7aa" stroke="#c2410c" stroke-width="1.8"/>
+<text x="60" y="207" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#7c2d12">LBA 0 — Sector MBR (512 bytes)</text>
+<text x="60" y="227" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#431407">Código de arranque (446 B) + 4 entradas (64 B) + Firma 0x55AA</text>
+<rect x="44" y="258" width="540" height="56" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.8"/>
+<text x="60" y="281" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#7c2d12">Partición Primaria 1 (Activa / Boot)</text>
+<text x="60" y="301" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#431407">Gestor de arranque / Sistema operativo (ej. C: o /boot)</text>
+<rect x="44" y="324" width="540" height="52" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.8"/>
+<text x="60" y="347" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#7c2d12">Partición Primaria 2</text>
+<text x="60" y="367" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#431407">Sistema o datos adicionales</text>
+<rect x="44" y="386" width="540" height="52" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.8"/>
+<text x="60" y="409" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#7c2d12">Partición Primaria 3</text>
+<text x="60" y="429" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#431407">Datos o segundo sistema operativo</text>
+<rect x="44" y="448" width="540" height="128" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="60" y="472" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#9a3412">4.ª entrada: Partición Extendida (contenedor para superar las 4)</text>
+<rect x="64" y="484" width="242" height="76" rx="8" fill="#ffffff" stroke="#ea580c"/>
+<text x="185" y="516" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="700" fill="#7c2d12" text-anchor="middle">Unidad Lógica 5</text>
+<text x="185" y="536" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">(EBR + Datos, ej. sda5)</text>
+<rect x="322" y="484" width="242" height="76" rx="8" fill="#ffffff" stroke="#ea580c"/>
+<text x="443" y="516" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="700" fill="#7c2d12" text-anchor="middle">Unidad Lógica 6</text>
+<text x="443" y="536" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">(EBR + Datos, ej. sda6)</text>
+<rect x="44" y="592" width="540" height="40" rx="8" fill="#fee2e2" stroke="#ef4444"/>
+<text x="314" y="617" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#991b1b" text-anchor="middle">Punto único de fallo: sin copia de respaldo ni verificación CRC32</text>
+<rect x="636" y="96" width="580" height="552" rx="16" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+<rect x="652" y="112" width="548" height="58" rx="12" fill="#059669"/>
+<text x="670" y="138" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">GPT (GUID Partition Table)</text>
+<text x="670" y="158" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#d1fae5">Estándar UEFI  ·  Discos &gt; 2 TiB (64 bits)  ·  Hasta 128 particiones</text>
+<rect x="656" y="184" width="540" height="52" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8"/>
+<text x="672" y="206" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#064e3b">LBA 0 — MBR Protector</text>
+<text x="672" y="226" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#1e293b">Impide que herramientas antiguas formateen el disco GPT por error</text>
+<rect x="656" y="245" width="540" height="54" rx="8" fill="#a7f3d0" stroke="#059669" stroke-width="1.8"/>
+<text x="672" y="267" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#064e3b">LBA 1 — Cabecera GPT Primaria</text>
+<text x="672" y="287" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#1e293b">Identificador único GUID del disco + suma de integridad CRC32</text>
+<rect x="656" y="308" width="540" height="54" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.8"/>
+<text x="672" y="330" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#064e3b">LBA 2..33 — Matriz de Particiones GUID Primaria</text>
+<text x="672" y="350" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#1e293b">Hasta 128 entradas directas (sin necesidad de particiones extendidas)</text>
+<rect x="656" y="371" width="540" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<text x="672" y="393" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#064e3b">Partición 1 — Sistema EFI (ESP · FAT32)</text>
+<text x="672" y="413" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#1e293b">Almacena cargadores .efi (BOOTMGR, grubx64.efi, systemd-boot)</text>
+<rect x="656" y="436" width="540" height="68" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.8"/>
+<text x="672" y="458" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#064e3b">Particiones 2..128 — Sistemas y Datos</text>
+<text x="672" y="478" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#1e293b">Volúmenes NTFS, ReFS, ext4, Btrfs, XFS o LVM superiores a 2 TiB</text>
+<rect x="656" y="513" width="540" height="58" rx="8" fill="#a7f3d0" stroke="#047857" stroke-width="1.8"/>
+<text x="672" y="535" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#064e3b">Final del disco — Matriz + Cabecera GPT de Respaldo</text>
+<text x="672" y="555" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12" fill="#1e293b">Réplica exacta al final del disco para autorrecuperar tablas dañadas</text>
+<rect x="656" y="592" width="540" height="40" rx="8" fill="#d1fae5" stroke="#10b981"/>
+<text x="926" y="617" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#065f46" text-anchor="middle">Alta resiliencia: doble tabla (inicio y fin del disco) validada con CRC32</text>
+</svg>
